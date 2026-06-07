@@ -1,0 +1,33 @@
+birdclef-2026/
+    train_audio/
+        class_a/
+            xxx.ogg
+        class_b/
+            yyy.ogg
+feature_extract.py      # 特征提取
+ml_train.py             # 传统ML训练 (KNN/SVM/RF)
+dl_model.py             # 深度学习 (CNN)
+bird_gui.py             # GUI界面
+plot_features.py        # 可视化
+
+# 生成的模型文件
+knn.pkl                 # 最终选择
+svm.pkl
+rf_fast.pkl
+label_encoder.pkl
+pca_transformer.pkl
+cnn_model.h5            # 深度学习模型
+dl_label_encoder.pkl
+
+
+# 1. 特征提取
+python feature_extract.py
+
+# 2. 训练传统ML模型
+python ml_train.py
+
+# 3. 训练深度学习模型（可选）
+python dl_model.py
+
+# 4. 启动GUI
+python bird_gui.py
